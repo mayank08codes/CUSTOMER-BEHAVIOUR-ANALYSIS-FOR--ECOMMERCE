@@ -23,7 +23,6 @@ E-commerce companies need to understand customer preferences and product perform
 ## Tools Used
 - Power BI
 - Excel
-- SQL
 - DAX
 - Power Query
 
@@ -47,10 +46,4 @@ E-commerce companies need to understand customer preferences and product perform
 - Focus marketing on high-engagement regions.
 
 
-
-## Files Included
-- Dataset(excel file)
-- Power BI Dashboard (.pbix)
-- SQL Queries(MY SQL WORKBENCH)
-- Jupyter notebook(FOR DATA VISUALIZATION)
 
